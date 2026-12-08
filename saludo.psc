@@ -3,4 +3,5 @@ Algoritmo saludo
 	Escribir '¿Como te llamas?'
 	Leer nombre
 	Escribir 'Hola,', nombre, '. Welcome'
+        
 FinAlgoritmo
